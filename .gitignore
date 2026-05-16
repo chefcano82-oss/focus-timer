@@ -1,0 +1,11 @@
+# Session log generated at runtime
+focus_log.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Windows
+Thumbs.db
+desktop.ini
